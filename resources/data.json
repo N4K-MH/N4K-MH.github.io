@@ -1,6 +1,6 @@
 {
-  "profile": "https://ugc.production.linktr.ee/017d6b91-eec0-4ebd-8967-af5ab9057b7f_PERFIL-2.png?io=true&size=avatar-v3_0",
-  "name": "N4K_MH",
+  "profile": "https://i.imgur.com/IYTtT1O.png",
+  "name": "N4K",
   "description": "Speedrunner de Monster Hunter e administrador do MHBR (maior Discord da América Latina). Streamer na Twitch e YouTube, criador de guias completos de progressão para todas as armas desde 2021.",
   "background": "",
   "theme": "dark",
@@ -28,7 +28,7 @@
   ],
   "items": [
     {
-      "id": "mpi0o8zyucms6qzmnwn",
+      "id": "mvkadus23o8c72wpjs",
       "type": "folder",
       "nome": "MH Wilds • Base",
       "topic": "Guias de Progressão",
@@ -160,7 +160,7 @@
       ]
     },
     {
-      "id": "mpi0o900ncfpcg6qy0m",
+      "id": "mvkadus5plkcbz47pxr",
       "type": "folder",
       "nome": "MH Rise • Base",
       "topic": "Guias de Progressão",
@@ -284,7 +284,7 @@
       ]
     },
     {
-      "id": "mpi0o903fkkr59qoei7",
+      "id": "mvkadusankmoq6k4skj",
       "type": "folder",
       "nome": "MH Rise • Sunbreak",
       "topic": "Guias de Progressão",
@@ -300,17 +300,25 @@
           "iconColor": "",
           "textColor": "rgb(240, 100, 90)",
           "fontSize": ""
+        },
+        {
+          "nome": "Espada Longa (LS)",
+          "url": "https://docs.google.com/document/d/14DpDQI_hC2KDoVg9S2Q9HtPB9U64A61aLDH3cbyhYxs/edit?usp=sharing",
+          "icon": "./resources/icons/MHIcons/40px-MHWI-Long_Sword_Icon_Rare_2.png.webp",
+          "iconColor": "",
+          "textColor": "rgb(240, 100, 90)",
+          "fontSize": ""
         }
       ]
     },
     {
-      "id": "mpi0o904ype7bszjma",
+      "id": "mvkadusanv3vjhayhgk",
       "type": "folder",
       "nome": "MH World • Base",
       "topic": "Guias de Progressão",
       "icon": "256x256.png",
       "iconColor": "",
-      "textColor": "rgb(222, 222, 222)",
+      "textColor": "rgb(135, 135, 135)",
       "fontSize": "14",
       "links": [
         {
@@ -318,7 +326,7 @@
           "url": "https://docs.google.com/document/d/14J7ibFL5zqACvrjazg-jET0ceb0fJ9KMYmtahSops1w/edit?usp=sharing",
           "icon": "./resources/icons/MHIcons/40px-MHWI-Great_Sword_Icon_Rare_2.png.webp",
           "iconColor": "",
-          "textColor": "rgb(222, 222, 222)",
+          "textColor": "rgb(135, 135, 135)",
           "fontSize": ""
         },
         {
@@ -326,7 +334,7 @@
           "url": "https://imgur.com/a/ug89oUc",
           "icon": "./resources/icons/MHIcons/40px-MHWI-Long_Sword_Icon_Rare_2.png.webp",
           "iconColor": "",
-          "textColor": "rgb(222, 222, 222)",
+          "textColor": "rgb(135, 135, 135)",
           "fontSize": ""
         },
         {
@@ -334,7 +342,7 @@
           "url": "https://imgur.com/a/p3Gtkho",
           "icon": "./resources/icons/MHIcons/40px-MHWI-Sword_and_Shield_Icon_Rare_2.png.webp",
           "iconColor": "",
-          "textColor": "rgb(222, 222, 222)",
+          "textColor": "rgb(135, 135, 135)",
           "fontSize": ""
         },
         {
@@ -342,7 +350,7 @@
           "url": "https://imgur.com/a/IHpRlZR",
           "icon": "./resources/icons/MHIcons/40px-MHWI-Dual_Blades_Icon_Rare_2.png.webp",
           "iconColor": "",
-          "textColor": "rgb(222, 222, 222)",
+          "textColor": "rgb(135, 135, 135)",
           "fontSize": ""
         },
         {
@@ -350,7 +358,7 @@
           "url": "https://imgur.com/a/q1xB1HK",
           "icon": "./resources/icons/MHIcons/40px-MHWI-Hammer_Icon_Rare_2.png.webp",
           "iconColor": "",
-          "textColor": "rgb(222, 222, 222)",
+          "textColor": "rgb(135, 135, 135)",
           "fontSize": ""
         },
         {
@@ -358,7 +366,7 @@
           "url": "https://imgur.com/a/vHjIa7c",
           "icon": "./resources/icons/MHIcons/40px-MHWI-Hunting_Horn_Icon_Rare_2.png.webp",
           "iconColor": "",
-          "textColor": "rgb(222, 222, 222)",
+          "textColor": "rgb(135, 135, 135)",
           "fontSize": ""
         },
         {
@@ -366,7 +374,7 @@
           "url": "https://imgur.com/a/8Mz0r0Z",
           "icon": "./resources/icons/MHIcons/40px-MHWI-Lance_Icon_Rare_2.png.webp",
           "iconColor": "",
-          "textColor": "rgb(222, 222, 222)",
+          "textColor": "rgb(135, 135, 135)",
           "fontSize": ""
         },
         {
@@ -374,7 +382,7 @@
           "url": "https://imgur.com/a/zkoeYO3",
           "icon": "./resources/icons/MHIcons/40px-MHWI-Gunlance_Icon_Rare_2.png.webp",
           "iconColor": "",
-          "textColor": "rgb(222, 222, 222)",
+          "textColor": "rgb(135, 135, 135)",
           "fontSize": ""
         },
         {
@@ -382,7 +390,7 @@
           "url": "https://imgur.com/a/YKzqo8f",
           "icon": "./resources/icons/MHIcons/40px-MHWI-Switch_Axe_Icon_Rare_2.png.webp",
           "iconColor": "",
-          "textColor": "rgb(222, 222, 222)",
+          "textColor": "rgb(135, 135, 135)",
           "fontSize": ""
         },
         {
@@ -390,7 +398,7 @@
           "url": "https://imgur.com/a/KjqIGLU",
           "icon": "./resources/icons/MHIcons/40px-MHWI-Charge_Blade_Icon_Rare_2.png.webp",
           "iconColor": "",
-          "textColor": "rgb(222, 222, 222)",
+          "textColor": "rgb(135, 135, 135)",
           "fontSize": ""
         },
         {
@@ -398,7 +406,7 @@
           "url": "https://imgur.com/a/AXEt147",
           "icon": "./resources/icons/MHIcons/40px-MHWI-Insect_Glaive_Icon_Rare_2.png.webp",
           "iconColor": "",
-          "textColor": "rgb(222, 222, 222)",
+          "textColor": "rgb(135, 135, 135)",
           "fontSize": ""
         },
         {
@@ -406,7 +414,7 @@
           "url": "https://imgur.com/a/qx5bpiw",
           "icon": "./resources/icons/MHIcons/40px-MHWI-Light_Bowgun_Icon_Rare_2.png.webp",
           "iconColor": "",
-          "textColor": "rgb(222, 222, 222)",
+          "textColor": "rgb(135, 135, 135)",
           "fontSize": ""
         },
         {
@@ -414,7 +422,7 @@
           "url": "https://imgur.com/a/5e9Un7G",
           "icon": "./resources/icons/MHIcons/40px-MHWI-Heavy_Bowgun_Icon_Rare_2.png.webp",
           "iconColor": "",
-          "textColor": "rgb(222, 222, 222)",
+          "textColor": "rgb(135, 135, 135)",
           "fontSize": ""
         },
         {
@@ -422,13 +430,13 @@
           "url": "https://imgur.com/a/mzOzPPe",
           "icon": "./resources/icons/MHIcons/40px-MHWI-Bow_Icon_Rare_2.png.webp",
           "iconColor": "",
-          "textColor": "rgb(222, 222, 222)",
+          "textColor": "rgb(135, 135, 135)",
           "fontSize": ""
         }
       ]
     },
     {
-      "id": "mpi0o906mppri6hsl1",
+      "id": "mvkaduscwtsuuxcx5e",
       "type": "folder",
       "nome": "MH World • Iceborne",
       "topic": "Guias de Progressão",
@@ -552,7 +560,7 @@
       ]
     },
     {
-      "id": "mpi0o9092z79s5yd30v",
+      "id": "mvkadusff6stcjjm53",
       "type": "folder",
       "nome": "Speedrunners BRs",
       "topic": "Parceiros MHBR",
@@ -612,7 +620,7 @@
       ]
     },
     {
-      "id": "mpi0o90ashlj2c0lsze",
+      "id": "mvkadusgol08ijbb34m",
       "type": "link",
       "topic": "Parceiros MHBR",
       "nome": "Discord • Monster Hunter Brasil",
@@ -623,7 +631,7 @@
       "fontSize": "14"
     },
     {
-      "id": "mpi0o90avm5fjvcel0h",
+      "id": "mvkadushcfy8tb3y4r",
       "type": "link",
       "topic": "Parceiros MHBR",
       "nome": "Academia Monster Hunter Brasil",
@@ -634,7 +642,7 @@
       "fontSize": ""
     },
     {
-      "id": "mpi0o90abpdtlp7xf1d",
+      "id": "mvkadush1ivqu2d2mte",
       "type": "link",
       "topic": "Parceiros MHBR",
       "nome": "Schrade Academy",
@@ -645,7 +653,7 @@
       "fontSize": ""
     },
     {
-      "id": "mpi0o90b84c8oukbjp9",
+      "id": "mvkadushwsaudp8vl7g",
       "type": "link",
       "topic": "Apoio",
       "nome": "Livepix • N4K",
@@ -656,7 +664,7 @@
       "fontSize": "14"
     },
     {
-      "id": "mpi0o90baph633bx7zn",
+      "id": "mvkadushsxwxbo2qb5a",
       "type": "link",
       "topic": "Apoio",
       "nome": "PayPal • N4K",
@@ -667,7 +675,7 @@
       "fontSize": "14"
     },
     {
-      "id": "mpi0o90b09o0pufupdg",
+      "id": "mvkadushe2f9ucxrfti",
       "type": "link",
       "topic": "Apoio",
       "nome": "Afiliado Nuuvem",
@@ -678,7 +686,7 @@
       "fontSize": "14"
     },
     {
-      "id": "mpi0o90b5hl94yzmpbf",
+      "id": "mvkadush87ql0ajqrr",
       "type": "link",
       "topic": "Apoio",
       "nome": "Afiliado Green Man Gaming",
