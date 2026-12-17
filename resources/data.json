@@ -2,28 +2,38 @@
   "profile": "https://i.imgur.com/IYTtT1O.png",
   "name": "N4K_MH",
   "description": "Speedrunner de Monster Hunter e administrador do MHBR (maior Discord da América Latina). Streamer na Twitch e YouTube, criador de guias completos de progressão para todas as armas desde 2021.",
-  "background": "",
+  "background": "https://imgur.com/a/hOoEsvv",
   "theme": "dark",
+  "appearance": {
+    "accent": "#8ea1ff",
+    "accent2": "#c084fc",
+    "backgroundStyle": "aurora",
+    "mouseEffect": true
+  },
   "redes": [
     {
       "nome": "Twitch",
       "url": "https://www.twitch.tv/n4k_mh",
-      "icon": "fab fa-twitch\" style=\"color: rgb(166, 68, 255);"
+      "icon": "fab fa-twitch",
+      "iconColor": "rgb(166, 68, 255)"
     },
     {
       "nome": "YouTube",
       "url": "https://www.youtube.com/@N4KMH",
-      "icon": "fab fa-youtube\" style=\"color: rgb(255, 0, 0);"
+      "icon": "fab fa-youtube",
+      "iconColor": "rgb(255, 0, 0)"
     },
     {
       "nome": "Twitter/X",
       "url": "https://x.com/N4K_MH",
-      "icon": "fab fa-x-twitter"
+      "icon": "fab fa-x-twitter",
+      "iconColor": ""
     },
     {
       "nome": "Discord",
       "url": "https://discord.gg/ayu6HFuSdu",
-      "icon": "fab fa-discord\" style=\"color: rgb(86, 98, 246);"
+      "icon": "fab fa-discord",
+      "iconColor": "rgb(86, 98, 246)"
     }
   ],
   "items": [
@@ -572,7 +582,7 @@
         {
           "nome": "Nix • CB",
           "url": "https://www.youtube.com/@mh_nix",
-          "icon": "fab fa-youtube\" style=\"color: rgb(225, 170, 70);",
+          "icon": "fab fa-youtube",
           "iconColor": "rgb(225, 170, 70)",
           "textColor": "",
           "fontSize": ""
@@ -580,7 +590,7 @@
         {
           "nome": "Hills • GS",
           "url": "https://www.youtube.com/@hills4359",
-          "icon": "fab fa-youtube\" style=\"color: rgb(225, 170, 70);",
+          "icon": "fab fa-youtube",
           "iconColor": "rgb(225, 170, 70)",
           "textColor": "",
           "fontSize": ""
@@ -588,7 +598,7 @@
         {
           "nome": "Sleepy • DB",
           "url": "https://www.youtube.com/@SleepyDB",
-          "icon": "fab fa-youtube\" style=\"color: rgb(225, 170, 70);",
+          "icon": "fab fa-youtube",
           "iconColor": "rgb(225, 170, 70)",
           "textColor": "",
           "fontSize": ""
@@ -596,7 +606,7 @@
         {
           "nome": "DanielS • LS",
           "url": "https://www.youtube.com/@Hunter_DanielS",
-          "icon": "fab fa-youtube\" style=\"color: rgb(225, 170, 70);",
+          "icon": "fab fa-youtube",
           "iconColor": "rgb(225, 170, 70)",
           "textColor": "",
           "fontSize": ""
@@ -604,7 +614,7 @@
         {
           "nome": "Ralph • LS",
           "url": "https://www.youtube.com/@ralph8589",
-          "icon": "fab fa-youtube\" style=\"color: rgb(225, 170, 70);",
+          "icon": "fab fa-youtube",
           "iconColor": "rgb(225, 170, 70)",
           "textColor": "",
           "fontSize": ""
@@ -612,7 +622,7 @@
         {
           "nome": "Persona Vergil (Kingwel) • Sim",
           "url": "https://www.youtube.com/@Kingwel/playlists",
-          "icon": "fab fa-youtube\" style=\"color: rgb(225, 170, 70);",
+          "icon": "fab fa-youtube",
           "iconColor": "rgb(225, 170, 70)",
           "textColor": "",
           "fontSize": ""
@@ -625,7 +635,7 @@
       "topic": "Parceiros MHBR",
       "nome": "Discord • Monster Hunter Brasil",
       "url": "https://discord.com/invite/mhbrasil",
-      "icon": "fab fa-discord\" style=\"color: rgb(86, 98, 246); font-size: 14px;",
+      "icon": "fab fa-discord",
       "iconColor": "rgb(86, 98, 246)",
       "textColor": "",
       "fontSize": "14"
@@ -658,7 +668,7 @@
       "topic": "Apoio",
       "nome": "Livepix • N4K",
       "url": "https://livepix.gg/n4k",
-      "icon": "fas fa-link\" style=\"color: rgb(93, 202, 165); font-size: 14px;",
+      "icon": "fas fa-link",
       "iconColor": "rgb(93, 202, 165)",
       "textColor": "",
       "fontSize": "14"
@@ -669,7 +679,7 @@
       "topic": "Apoio",
       "nome": "PayPal • N4K",
       "url": "https://streamelements.com/n4k_mh/tip",
-      "icon": "fas fa-link\" style=\"color: rgb(93, 202, 165); font-size: 14px;",
+      "icon": "fas fa-link",
       "iconColor": "rgb(93, 202, 165)",
       "textColor": "",
       "fontSize": "14"
@@ -680,7 +690,7 @@
       "topic": "Apoio",
       "nome": "Afiliado Nuuvem",
       "url": "https://bit.ly/nuuvemN4KMH",
-      "icon": "fas fa-link\" style=\"color: rgb(93, 202, 165); font-size: 14px;",
+      "icon": "fas fa-link",
       "iconColor": "rgb(93, 202, 165)",
       "textColor": "",
       "fontSize": "14"
@@ -691,7 +701,7 @@
       "topic": "Apoio",
       "nome": "Afiliado Green Man Gaming",
       "url": "https://greenmangaming.sjv.io/qz6K6g",
-      "icon": "fas fa-link\" style=\"color: rgb(93, 202, 165); font-size: 14px;",
+      "icon": "fas fa-link",
       "iconColor": "rgb(93, 202, 165)",
       "textColor": "",
       "fontSize": "14"
