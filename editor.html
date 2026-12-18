@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Editor visual do Hyperlink: edite perfil, redes e links, e baixe o data.json ou o pacote completo.">
+    <title>Hyperlink Editor</title>
+    <link rel="icon" type="image/png" href="./resources/icons/Favicon.png">
+    <link rel="stylesheet" href="./resources/style/editor.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <!-- Aplica o tema do editor antes de pintar (evita flash) -->
+    <script>
+        (function () {
+            try {
+                var tema = localStorage.getItem("editor-theme");
+                document.documentElement.dataset.theme = tema === "light" ? "light" : "dark";
+            } catch (e) {
+                document.documentElement.dataset.theme = "dark";
+            }
+        })();
+    </script>
+</head>
+
+<body>
+
+    <div class="page-layout">
+        <aside class="preview-panel">
+            <p class="preview-label">Prévia ao vivo</p>
+            <div class="phone-frame">
+                <iframe id="preview-iframe" src="./index.html" title="Preview do perfil"></iframe>
+            </div>
+        </aside>
+
+        <!-- Resizer entre preview e editor -->
+        <div class="resizer" id="panel-resizer"></div>
+
+        <!-- EDITOR (direita) -->
+        <main class="editor-panel">
+
+            <header class="editor-header">
+                <div class="editor-header-row">
+                    <div class="editor-title">
+                        <span class="editor-eyebrow">Hyperlink</span>
+                        <h1>Editor de Perfil</h1>
+                        <p>Configure o seu <code>data.json</code> sem precisar editar código</p>
+                    </div>
+                    <div class="editor-actions">
+                        <div id="save-indicator" class="save-indicator">
+                            <i class="fas fa-cloud"></i> Salvo
+                        </div>
+                        <button id="editor-theme-toggle" class="icon-btn" type="button"
+                            aria-label="Alternar tema do editor" title="Alternar tema">
+                            <i class="fas fa-circle-half-stroke" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <div id="load-status" class="load-msg" style="display:none"></div>
+
+            <div class="tabs" role="tablist" aria-label="Seções do editor">
+                <button class="tab active" data-tab="perfil" role="tab" aria-selected="true"><i class="fas fa-user"></i> Perfil</button>
+                <button class="tab" data-tab="redes" role="tab" aria-selected="false"><i class="fas fa-share-nodes"></i> Redes</button>
+                <button class="tab" data-tab="pastas" role="tab" aria-selected="false"><i class="fas fa-folder"></i> Pastas &amp; Links</button>
+                <button class="tab" data-tab="json" role="tab" aria-selected="false"><i class="fas fa-code"></i> JSON Final</button>
+            </div>
+
+            <!-- PERFIL -->
+            <section id="sec-perfil" class="section active">
+                <p class="section-title">Informações do Perfil</p>
+                <div class="card">
+                    <div class="field-group">
+                        <label for="p-foto">URL da Foto de Perfil</label>
+                        <div class="foto-row">
+                            <input id="p-foto" type="url" placeholder="https://...">
+                            <img id="foto-preview" class="profile-preview" src="" alt="Preview"
+                                onerror="this.style.display='none'">
+                        </div>
+                        <span class="hint">Cole a URL de qualquer imagem pública (linktr.ee, imgur, etc.)</span>
+                    </div>
+                    <div class="field-group">
+                        <label for="p-nome">Nome / Handle</label>
+                        <input id="p-nome" type="text" placeholder="Ex: N4K">
+                    </div>
+                    <div class="field-group">
+                        <label for="p-desc">Descrição / Bio</label>
+                        <textarea id="p-desc" placeholder="Conte um pouco sobre você..."></textarea>
+                    </div>
+                    <div class="field-group">
+                        <label for="p-bg">URL da Imagem de Fundo <span class="badge">opcional</span></label>
+                        <div class="foto-row">
+                            <input id="p-bg" type="url" placeholder="https://...">
+                            <img id="bg-preview" class="profile-preview" src="" alt="Preview"
+                                onerror="this.style.display='none'">
+                        </div>
+                        <span class="hint">A imagem de fundo é opcional, mas pode deixar seu perfil mais bonito! Use uma
+                            imagem clara e sem muitos detalhes para melhor resultado.</span>
+                    </div>
+                    <div class="field-group">
+                        <label for="p-theme">Tema Padrão</label>
+                        <select id="p-theme">
+                            <option value="dark">Escuro</option>
+                            <option value="light">Claro</option>
+                        </select>
+                    </div>
+                    <div class="field-group">
+                        <label>Aparência do Site <span class="badge">customizável</span></label>
+                        <div class="appearance-colors">
+                            <div class="color-picker-row">
+                                <span class="cpick-label"><i class="fas fa-droplet" aria-hidden="true"></i> Destaque</span>
+                                <input type="color" id="p-accent" class="color-swatch" value="#8ea1ff"
+                                    aria-label="Cor de destaque do site">
+                                <span class="color-value-label" id="p-accent-lbl">#8ea1ff</span>
+                            </div>
+                            <div class="color-picker-row">
+                                <span class="cpick-label"><i class="fas fa-star" aria-hidden="true"></i> Secundária</span>
+                                <input type="color" id="p-accent2" class="color-swatch" value="#c084fc"
+                                    aria-label="Cor secundária do site">
+                                <span class="color-value-label" id="p-accent2-lbl">#c084fc</span>
+                            </div>
+                        </div>
+                        <div class="appearance-options">
+                            <div class="appearance-field">
+                                <label for="p-bg-style">Estilo de fundo</label>
+                                <select id="p-bg-style">
+                                    <option value="aurora">Aurora suave</option>
+                                    <option value="gradient">Gradiente</option>
+                                    <option value="solid">Cor sólida</option>
+                                </select>
+                            </div>
+                            <label class="toggle-field" for="p-mouse-effect">
+                                <input type="checkbox" id="p-mouse-effect" checked>
+                                <span>Efeito suave seguindo o mouse</span>
+                            </label>
+                        </div>
+                        <span class="hint">As cores de destaque aparecem nos ícones, hovers e no brilho do fundo.
+                            O efeito do mouse é desativado automaticamente em telas de toque.</span>
+                    </div>
+                </div>
+
+
+            </section>
+
+            <!-- REDES -->
+            <section id="sec-redes" class="section">
+                <p class="section-title">Redes Sociais <span class="badge">ícones no topo do perfil</span></p>
+
+                <div class="list-toolbar">
+                    <div class="search-field">
+                        <i class="fas fa-search" aria-hidden="true"></i>
+                        <input id="search-redes" type="search" placeholder="      Buscar por nome ou URL…"
+                            aria-label="Buscar redes sociais" data-no-save>
+                    </div>
+                    <span class="count-chip" id="count-redes" aria-live="polite">0 redes</span>
+                    <div class="toolbar-actions">
+                        <button class="btn" id="btn-toggle-redes" type="button">
+                            <i class="fas fa-angles-down"></i> Expandir tudo
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Criação rápida de rede -->
+                <div class="quick-add quick-add-top" id="quick-add-rede">
+                    <input class="qa-name" type="text" placeholder="Nome (ex: Instagram)" aria-label="Nome da nova rede" data-no-save>
+                    <input class="qa-url" type="url" placeholder="https://instagram.com/…" aria-label="URL da nova rede" data-no-save>
+                    <button class="btn btn-primary" type="button" data-action="quick-add-rede">
+                        <i class="fas fa-plus"></i> Adicionar
+                    </button>
+                </div>
+
+                <div id="redes-list"></div>
+                <p class="empty-state" id="empty-redes" hidden>Nenhuma rede encontrada.</p>
+                <button class="btn btn-add" id="btn-add-rede"><i class="fas fa-plus"></i> Adicionar rede</button>
+            </section>
+
+            <!-- PASTAS -->
+            <section id="sec-pastas" class="section">
+                <p class="section-title">Pastas &amp; Links</p>
+
+                <div class="list-toolbar">
+                    <div class="search-field">
+                        <i class="fas fa-search" aria-hidden="true"></i>
+                        <input id="search-pastas" type="search" placeholder="     Buscar pasta, link ou tópico…"
+                            aria-label="Buscar pastas e links" data-no-save>
+                    </div>
+                    <span class="count-chip" id="count-pastas" aria-live="polite">0 pastas</span>
+                    <span class="count-chip" id="count-direct" aria-live="polite">0 links</span>
+                    <div class="toolbar-actions">
+                        <button class="btn" id="btn-toggle-pastas" type="button">
+                            <i class="fas fa-angles-down"></i> Expandir tudo
+                        </button>
+                    </div>
+                </div>
+
+                <div id="pastas-list"></div>
+                <p class="empty-state" id="empty-pastas" hidden>Nenhuma pasta encontrada.</p>
+                <button class="btn btn-add" id="btn-add-pasta"><i class="fas fa-plus"></i> Adicionar pasta</button>
+
+                <p class="sub-title">Links diretos</p>
+                <div id="direct-links-list"></div>
+                <p class="empty-state" id="empty-direct" hidden>Nenhum link direto encontrado.</p>
+                <button class="btn btn-add" id="btn-add-dl"><i class="fas fa-plus"></i> Adicionar link direto</button>
+            </section>
+
+            <!-- JSON -->
+            <section id="sec-json" class="section">
+                <p class="section-title">JSON Gerado</p>
+                <div class="json-actions">
+                    <button class="btn btn-primary" id="btn-gerar"><i class="fas fa-code"></i> Gerar JSON</button>
+                    <button class="btn" id="btn-copiar"><i class="fas fa-copy"></i> Copiar</button>
+                    <button class="btn" id="btn-download-json"><i class="fas fa-download"></i> Download data.json</button>
+
+                    <label for="jsonFileInput" class="btn">
+                        <i class="fas fa-file-import"></i> Carregar JSON
+                    </label>
+                    <input type="file" id="jsonFileInput" style="visibility: hidden; display: none;" accept=".json" />
+
+                    <button class="btn" id="btn-reset-json" title="Descarta o rascunho e recarrega o data.json do projeto">
+                        <i class="fas fa-rotate-left"></i> Resetar
+                    </button>
+
+                    <span id="copy-ok" class="copy-msg"><i class="fas fa-check"></i> Copiado!</span>
+                </div>
+                <textarea id="json-out" class="output-area" readonly></textarea>
+                <p class="hint" style="margin-top:12px">
+                    Coloque o <code>data.json</code> dentro de <code>resources/</code> no seu GitHub Pages
+                </p>
+                <br>
+
+                <button class="btn btn-primary" id="btn-download"><i class="fas fa-box"></i> Download Pacote Completo</button>
+
+                <p class="hint" style="margin-top:12px">
+                    Baixe o pacote completo com todos os arquivos necessários prontos para publicar
+                </p>
+
+            </section>
+
+        </main>
+
+
+    </div>
+
+    <script src="./resources/script/utils.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="./resources/script/editor.js"></script>
+</body>
+
+</html>

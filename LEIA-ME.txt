@@ -1,0 +1,12 @@
+Hyperlink — pacote gerado pelo editor
+
+Conteúdo:
+- index.html: página pública
+- editor.html: editor (opcional para publicar)
+- resources/: estilos, scripts, data.json e ícones
+
+Para publicar, envie index.html e a pasta resources/ para o seu host
+(GitHub Pages, Netlify, etc.). O editor.html não é necessário no site final.
+
+Observação: ícones do Font Awesome vêm por CDN e precisam de internet.
+Ícones locais referenciados no data.json foram incluídos quando encontrados.

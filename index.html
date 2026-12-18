@@ -4,6 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Hyperlink</title>
+    <meta name="description" content="Links e projetos em um só lugar." />
+    <meta name="theme-color" content="#0a0c16" />
+    <meta name="color-scheme" content="dark light" />
+
+    <!-- Open Graph / compartilhamento -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Hyperlink" />
+    <meta property="og:title" content="Hyperlink" />
+    <meta property="og:description" content="Links e projetos em um só lugar." />
+    <meta property="og:image" content="./resources/icons/Favicon.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Hyperlink" />
+    <meta name="twitter:description" content="Links e projetos em um só lugar." />
+    <meta name="twitter:image" content="./resources/icons/Favicon.png" />
+
     <link rel="icon" type="image/png" href="./resources/icons/Favicon.png" />
     <link rel="stylesheet" href="resources/style/style.css" />
     <link
@@ -12,24 +27,47 @@
     />
   </head>
 
-  <body class="dark-theme">
-    <div class="container">
+  <body class="dark-theme bg-aurora">
+    <!-- Aplica o tema salvo antes de pintar a página (evita flash) -->
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem("theme");
+          var isLight = theme === "light";
+          document.body.classList.remove("dark-theme", "light-theme");
+          document.body.classList.add((isLight ? "light" : "dark") + "-theme");
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", isLight ? "#edf0f9" : "#0a0c16");
+        } catch (e) {
+          /* localStorage indisponível */
+        }
+      })();
+    </script>
 
-      <div id="counters" title="update automatically">
-        <div class="eye">
+    <!-- Fundo ambiente e brilho sutil que acompanha o mouse -->
+    <div class="ambient" aria-hidden="true">
+      <span class="orb orb-1"></span>
+      <span class="orb orb-2"></span>
+      <span class="orb orb-3"></span>
+    </div>
+    <div class="pointer-glow" aria-hidden="true"></div>
+
+    <main class="container">
+      <div id="counters" title="Visualizações (atualiza automaticamente)" aria-label="Visualizações do perfil">
+        <div class="eye" aria-hidden="true">
           <div class="iris">
             <div class="pupil"></div>
             <div class="shine"></div>
           </div>
         </div>
-        <span id="views">0</span>
+        <span id="views" aria-live="polite">0</span>
       </div>
 
-      <button id="theme-toggle" class="theme-toggle">
-        <i class="fas fa-moon"></i>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Alternar tema" aria-pressed="false">
+        <i class="fas fa-moon" aria-hidden="true"></i>
       </button>
 
-      <img id="profile" src="" alt="Profile" />
+      <img id="profile" src="" alt="Foto de perfil" />
       <h1 id="name"></h1>
       <span id="description"></span>
 
@@ -40,7 +78,13 @@
       </div>
 
       <span id="me">Create with 🖤 and Copyright ©️ for SrShadowy</span>
-    </div>
+    </main>
+
+    <noscript>
+      <p style="text-align: center; padding: 1rem; opacity: 0.7">
+        Ative o JavaScript para visualizar o perfil.
+      </p>
+    </noscript>
 
     <script src="./resources/script/utils.js"></script>
     <script src="./resources/script/main.js"></script>
